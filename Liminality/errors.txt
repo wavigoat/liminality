@@ -1,0 +1,12 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+The label poolroom is defined twice, at File "game/script.rpy", line 738:
+label poolroom:
+and File "game/script.rpy", line 739:
+    label poolroom:
+
+
+Ren'Py Version: Ren'Py 8.3.2.24090902
+Mon Aug  4 20:36:19 2025

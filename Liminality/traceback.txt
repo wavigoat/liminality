@@ -1,0 +1,28 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 45, in script
+    if walking_choice < 1:
+  File "game/script.rpy", line 45, in <module>
+    if walking_choice < 1:
+NameError: name 'walking_choice' is not defined
+
+-- Full Traceback ------------------------------------------------------------
+
+Full traceback:
+  File "game/script.rpy", line 45, in script
+    if walking_choice < 1:
+  File "C:\Users\katie\Downloads\renpy-8.3.2-sdk\renpy\ast.py", line 1843, in execute
+    if renpy.python.py_eval(condition):
+  File "C:\Users\katie\Downloads\renpy-8.3.2-sdk\renpy\python.py", line 1209, in py_eval
+    return py_eval_bytecode(code, globals, locals)
+  File "C:\Users\katie\Downloads\renpy-8.3.2-sdk\renpy\python.py", line 1202, in py_eval_bytecode
+    return eval(bytecode, globals, locals)
+  File "game/script.rpy", line 45, in <module>
+    if walking_choice < 1:
+NameError: name 'walking_choice' is not defined
+
+Windows-10-10.0.26100 AMD64
+Ren'Py 8.3.2.24090902
+Liminality 1.0
+Wed Jul 30 02:44:24 2025
